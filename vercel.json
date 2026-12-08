@@ -3,7 +3,7 @@
   "outputDirectory": "frontend/dist",
   "installCommand": "echo skip",
   "rewrites": [
-    { "source": "/api/:path*", "destination": "https://YOUR-RENDER-API.onrender.com/api/:path*" },
+    { "source": "/api/:path*", "destination": "https://warrantyiq-api.onrender.com/api/:path*" },
     { "source": "/((?!api/).*)", "destination": "/index.html" }
   ]
 }
